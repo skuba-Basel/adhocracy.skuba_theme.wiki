@@ -30,6 +30,8 @@ The [sources] part is only necessary if the theme repository should be checked o
 ## How to update a theme
 
 * if only changing SCSS execute `bin/buildout install stylesheets`
+
 * if changing the XSLT either restart adhocracy manually or with supervisord
+
     $ bin/supervisorctl stop adhocracy
     $ bin/paster serve etc/adhocracy.ini
