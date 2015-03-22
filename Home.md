@@ -7,8 +7,7 @@ Welcome to the adhocracy.skuba_theme wiki!
 
 ## Buildout
 
-Read the INSTALLATION.rst file
-
+Read the `INSTALLATION.rst` file in the root directory
 
 ## How to include a theme in the build
 
@@ -18,12 +17,13 @@ Add the following to buildout.cfg:
 
 2. add as separate sections (i.e. just before another some section block `[<someName>]`)
 
-    [adhocracy_code]
-    relative_theme_dir = src/adhocracy.skuba_theme/adhocracy/skuba_theme
-    
-    [sources] 
-    adhocracy.skuba_theme = git https://github.com/liqd/adhocracy.skuba_theme
+<pre>
+[adhocracy_code]
+relative_theme_dir = src/adhocracy.skuba_theme/adhocracy/skuba_theme
 
+[sources] 
+adhocracy.skuba_theme = git https://github.com/liqd/adhocracy.skuba_theme
+</pre>
 
 The [sources] part is only necessary if the theme repository should be checked out to 
 `src/adhocracy.skuba_theme`
@@ -34,6 +34,5 @@ The [sources] part is only necessary if the theme repository should be checked o
 * if only changing SCSS execute `bin/buildout install stylesheets`
 
 * if changing the XSLT either restart adhocracy manually or with supervisord
-
-    $ bin/supervisorctl stop adhocracy
-    $ bin/paster serve etc/adhocracy.ini
+<pre>$ bin/supervisorctl stop adhocracy
+$ bin/paster serve etc/adhocracy.ini</pre>
