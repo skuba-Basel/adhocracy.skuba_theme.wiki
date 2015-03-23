@@ -28,6 +28,7 @@ adhocracy.skuba_theme = git https://github.com/liqd/adhocracy.skuba_theme
 The [sources] part is only necessary if the theme repository should be checked out to 
 `src/adhocracy.skuba_theme`
 
+When the buildout is run, this Diazo should be installed alongside.
 
 ## How to update a theme
 
