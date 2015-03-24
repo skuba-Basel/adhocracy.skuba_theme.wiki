@@ -2,8 +2,14 @@ Welcome to the adhocracy.skuba_theme wiki!
 
 ## How to change to the adhocracy user on the server
 
-     sudo -u adhocracy -s
+    $ sudo -u adhocracy -s
 
+
+## How to set the proxy
+
+Before certain operations the proxy must be set manually as follows (e.g. see [this issue](https://github.com/skuba-Basel/adhocracy.skuba_theme/issues/2#issuecomment-84593530) )
+
+    $ export http_proxy=http://proxy.unibas.ch:3128 && export https_proxy=http://proxy.unibas.ch:3128
 
 ## Buildout
 
