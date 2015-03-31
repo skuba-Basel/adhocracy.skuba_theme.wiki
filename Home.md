@@ -15,6 +15,8 @@ Before certain operations the proxy must be set manually as follows (e.g. see [t
 
 Read the `INSTALLATION.rst` file in the root directory
 
+Note that to keep settings beyond buildouts you should set them into `buildout-my.cfg`, not in `etc/adhocracy.ini`
+
 ## How to include a theme in the build
 
 Add the following to buildout.cfg:
