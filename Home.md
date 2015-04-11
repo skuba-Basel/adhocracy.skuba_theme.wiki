@@ -45,3 +45,7 @@ When the buildout is run, this Diazo should be installed alongside.
 * go to the adhocracy directory
 
 * to update the source, recompile the stylesheets and restart the server type `cd src/adhocracy.skuba_theme/ && git pull && cd ../.. && bin/buildout install stylesheets && bin/supervisorctl reload`
+
+## Changes to the codebase
+
+execute `bin/buildout -c buildout-my.cfg && bin/supervisorctl reload` if other changes were made to the code base such as updating the translations
