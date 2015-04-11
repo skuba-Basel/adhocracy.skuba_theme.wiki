@@ -38,10 +38,10 @@ The [sources] part is only necessary if the theme repository should be checked o
 
 When the buildout is run, this Diazo should be installed alongside.
 
-## How to update a theme
+## How to update the skuba theme
 
-* if only changing SCSS execute `bin/buildout install stylesheets`
+* Change to the adhocracy user
 
-* if changing the XSLT either restart adhocracy manually or with supervisord
-<pre>$ bin/supervisorctl stop adhocracy
-$ bin/paster serve etc/adhocracy.ini</pre>
+* go to the adhocracy directory
+
+* to update the source, recompile the stylesheets and restart the server type `cd src/adhocracy.skuba_theme/ && git pull && cd ../.. && bin/buildout install stylesheets && bin/supervisorctl reload`
