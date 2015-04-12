@@ -49,3 +49,10 @@ When the buildout is run, this Diazo should be installed alongside.
 ## Changes to the codebase
 
 execute `bin/buildout -c buildout-my.cfg && bin/supervisorctl reload` if other changes were made to the code base such as updating the translations
+
+## How to make a created user an admin
+
+get the username from the profile page, e.g. if the "about" page is at 
+`https://unsere.skuba.ch/user/bezator/about` then the username is `bezator`
+then on the console in the directory
+`bin/adhocpy scripts/make_user_admin.py etc/adhocracy.ini <username>`
